@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scientific Scanner</title>
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- IDENTITAS (KANAN ATAS) -->
+<div class="identity-box">
+    <p><strong>Regina Mutiara Winokan</strong></p>
+    <p>NIM: 241011060056</p>
+</div>
+
+<!-- CARD -->
+<div class="card">
+
+    <h1>Scientific Scanner</h1>
+    <p class="subtitle">Cek & konversi notasi ilmiah dengan cepat</p>
+
+    <!-- INPUT + BUTTON -->
+    <div class="input-group">
+        <input type="text" id="inputNumber" placeholder="Contoh: 3e5 atau 2 x 10^3">
+        <button onclick="checkScientific()">Check</button>
+    </div>
+
+    <!-- RESULT -->
+    <div class="result-box">
+        <p class="label">RESULT</p>
+        <div id="resultText" class="result-text"></div>
+        <div id="convertText" class="convert-text"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
